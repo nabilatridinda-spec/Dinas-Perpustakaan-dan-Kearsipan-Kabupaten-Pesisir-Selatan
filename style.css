@@ -1,168 +1,80 @@
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
-    background: #FFF5F7;
-    color: #4A4145;
-    line-height: 1.6;
-}
-
-/* Header */
-header {
-    background: #C76D8A;
-    color: #FFF9FA;
-    text-align: center;
-    padding: 40px 20px 45px;
-}
-
-header h1 {
-    font-size: 28px;
-    margin-bottom: 12px;
-    text-shadow: 0 2px 4px rgba(120, 50, 70, 0.25);
-}
-
-header p {
-    max-width: 750px;
-    margin: 0 auto;
-    font-size: 15px;
-}
-
-/* Navigasi */
-nav {
-    background: #A94F70;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 35px;
-    padding: 16px 10px;
-}
-
-nav a {
-    color: #FFFFFF;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
-}
-
-nav a:hover {
-    color: #FFE4EC;
-    text-decoration: underline;
-}
-
-/* Konten utama */
-main {
-    max-width: 980px;
-    margin: 30px auto;
-    padding: 0 15px;
-}
-
-section {
-    background: #FFFFFF;
-    border-radius: 16px;
-    box-shadow: 0 4px 12px rgba(170, 90, 115, 0.12);
-    padding: 25px;
-    margin-bottom: 22px;
-    border: 1px solid #F5DCE3;
-}
-
-section h2 {
-    color: #B45878;
-    font-size: 22px;
-    margin-bottom: 14px;
-}
-
-section p {
-    margin-bottom: 18px;
-}
-
-/* Tombol */
-.tombol {
-    display: inline-block;
-    background: #C76D8A;
-    color: #FFFFFF;
-    text-decoration: none;
-    padding: 12px 20px;
-    border-radius: 25px;
-    font-size: 15px;
-    font-weight: 600;
-    transition: 0.3s;
-}
-
-.tombol:hover {
-    background: #A94F70;
-    transform: translateY(-2px);
-}
-
-/* Galeri */
-.galeri {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.galeri figure {
-    background: #FFF9FA;
-    border: 1px solid #F2D6DF;
-    border-radius: 12px;
-    overflow: hidden;
-    transition: 0.3s;
-}
-
-.galeri figure:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 6px 15px rgba(170, 90, 115, 0.15);
-}
-
-.galeri img {
-    display: block;
-    width: 100%;
-    height: 190px;
-    object-fit: cover;
-}
-
-.galeri figcaption {
-    padding: 14px 12px;
-    font-weight: 600;
-    color: #B45878;
-    text-align: center;
-}
-
-/* Footer */
-footer {
-    background: #8F405F;
-    color: #FFF;
-    text-align: center;
-    padding: 20px;
-}
-
-footer p {
-    margin: 0;
-}
-
-/* Tampilan HP */
-@media (max-width: 700px) {
-    .galeri {
-        grid-template-columns: 1fr;
-    }
-
-    nav ul {
-        gap: 18px;
-    }
-}
-```
+/* Perpustakaan Digital Pesisir Selatan - tema biru tua dan emas */
+:root{--navy:#14213d;--navy2:#0b1328;--gold:#e6b65c;--ink:#202a3b;--muted:#687386;--white:#fff;--line:#e5e8ef;--teal:#2b8c86}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6fa;color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;border-bottom:3px solid var(--gold);position:sticky;top:0;z-index:10}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:13px 22px;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;min-width:240px;text-decoration:none}
+.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;font-size:25px;background:#fff}
+.brand strong{display:block;color:var(--gold);font-family:Georgia,serif;font-size:18px}
+.brand small{display:block;color:#d5dcec;font-size:11px}
+nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+nav a{color:#e6ebf5;text-decoration:none;padding:9px 12px;border-radius:7px;font-size:13px}
+nav a:hover,nav a.active{background:#2a3856;color:var(--gold)}
+.menu{display:none;background:transparent;color:white;border:1px solid #60708b;padding:8px 11px;border-radius:7px}
+main{max-width:1180px;margin:auto;padding:28px 22px}
+.hero{min-height:350px;border-radius:16px;overflow:hidden;position:relative;background:linear-gradient(110deg,#0b1932,#193d53);color:white;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:42px}
+.hero-content{flex:1;max-width:620px;position:relative;z-index:1}
+.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+.hero h1{font:bold clamp(30px,5vw,48px)/1.12 Georgia,serif;margin:12px 0}
+.hero p{color:#e1e8f2;max-width:590px}
+.hero-photo{flex:0 1 40%;min-width:270px;height:270px;border:3px solid #e6b65c88;border-radius:18px;overflow:hidden;background:#203d52;box-shadow:0 15px 35px #0004}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:11px 17px;border-radius:8px;text-decoration:none;font-weight:bold;font-size:13px;border:1px solid var(--gold);background:var(--gold);color:#17233b;cursor:pointer}
+.btn.secondary{background:transparent;color:white;border-color:#aebbd0}
+.btn:hover{filter:brightness(1.06)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0 34px}
+.stat{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:0 4px 16px #14213d08}
+.stat b{font:bold 25px Georgia;color:var(--navy);display:block}
+.stat span{font-size:12px;color:var(--muted)}
+.section{margin:34px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:16px}
+.section h2{font:bold 27px Georgia;color:var(--navy);margin:0}
+.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:13px;padding:20px;box-shadow:0 5px 20px #14213d08}
+.card-icon{width:43px;height:43px;border-radius:11px;background:#f7edda;color:#93651c;display:grid;place-items:center;font-size:22px;margin-bottom:12px}
+.card h3{margin:0 0 6px;color:var(--navy);font:bold 18px Georgia}
+.card p{font-size:13px;color:var(--muted);margin:0 0 12px}
+.link{color:#247b79;text-decoration:none;font-size:13px;font-weight:bold}
+.text-button{border:0;background:none;padding:0;cursor:pointer}
+.notice{background:#fff8e9;border-left:4px solid var(--gold);padding:15px 18px;border-radius:8px;font-size:13px;color:#66502c}
+.searchbox{background:var(--navy);color:white;border-radius:15px;padding:25px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.searchbox h2{font:bold 24px Georgia;margin:0 0 4px;color:white}
+.searchbox p{margin:0;color:#cbd5e5;font-size:13px}
+.search-form{display:flex;gap:8px}
+.search-form input{min-width:240px;padding:12px;border-radius:8px;border:1px solid #b8c3d5;font-size:14px}
+.result{margin-top:12px;font-size:13px;color:#f6d58f;grid-column:1/-1}
+.books{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.book{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 15px #14213d0b}
+.book[hidden]{display:none}
+.cover-img{width:100%;height:205px;display:block;object-fit:cover;background:#e9edf3}
+.book-info{padding:13px}
+.book-info b{display:block;color:var(--navy);font-size:14px;min-height:42px}
+.book-info small{color:var(--muted);font-size:11px}
+.book-actions{display:grid;gap:7px;margin-top:13px}
+.book-btn{display:block;text-align:center;padding:8px 9px;border-radius:7px;text-decoration:none;background:var(--navy);color:white;font-weight:bold;font-size:12px}
+.book-btn.download{background:var(--gold);color:#17233b}
+.small-note{font-size:11px;color:var(--muted);margin-top:14px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery figure{margin:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gallery img{width:100%;height:205px;object-fit:cover;display:block}
+.gallery figcaption{text-align:center;padding:12px;font-weight:bold;color:var(--navy)}
+footer{background:var(--navy2);color:#d4dbea;margin-top:45px;padding:32px 22px}
+.foot{max-width:1180px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px}
+.foot h3{color:var(--gold);font:bold 18px Georgia}
+.foot p,.foot a{font-size:12px;color:#c4cede}
+.foot a{display:block;text-decoration:none;margin:5px 0}
+.modal{display:none;position:fixed;inset:0;background:#081329bb;z-index:30;align-items:center;justify-content:center;padding:18px}
+.modal.show{display:flex}
+.modal-box{background:white;border-radius:14px;padding:23px;max-width:520px;width:100%;position:relative}
+.modal-box h2{margin-top:0;color:var(--navy);font-family:Georgia}
+.close{position:absolute;right:14px;top:10px;border:0;background:none;font-size:24px;cursor:pointer}
+label{font-size:13px;font-weight:bold;display:block;margin:10px 0 5px}
+input,textarea{width:100%;padding:11px;border:1px solid #ccd3df;border-radius:7px;font:inherit}
+textarea{min-height:90px}
+.muted{font-size:13px;color:var(--muted)}
+@media(max-width:900px){.nav{align-items:flex-start;flex-wrap:wrap}.menu{display:block;margin-left:auto}nav{display:none;width:100%;flex-direction:column;align-items:stretch}nav.open{display:flex}.hero{padding:30px 24px}.hero-photo{min-width:220px;height:230px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr 1fr}.books{grid-template-columns:repeat(2,1fr)}.searchbox{grid-template-columns:1fr}.search-form input{min-width:0;flex:1}.foot{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){main{padding:18px 14px}.hero{flex-direction:column;align-items:stretch;padding:25px 20px}.hero-photo{width:100%;min-width:0;height:210px}.grid,.gallery{grid-template-columns:1fr}.books{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cover-img{height:165px}.stats{gap:9px}.stat{padding:13px}.section h2{font-size:23px}.search-form{flex-direction:column}.search-form input{width:100%}.foot{grid-template-columns:1fr}.brand strong{font-size:15px}.brand small{font-size:10px}}
